@@ -97,6 +97,14 @@ RUN rpm --import https://packages.microsoft.com/keys/microsoft.asc \
     && dnf remove -y glibc-all-langpacks mesa-vulkan-drivers \
     && dnf clean all
 
+# Helm command line
+ARG HELM_VERSION=v4.3.1
+ARG HELM_URL=https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz
+RUN \
+    curl -sSL --fail-with-body ${HELM_URL} \
+        | tar -C /usr/local/bin --strip-components=1 -xz linux-amd64/helm \
+    && chmod 0755 /usr/local/bin/helm
+
 # kubectl from the upstream Kubernetes release channel.
 ARG KUBECTL_URL=https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/${TARGETARCH}/kubectl
 RUN curl -sSL --fail-with-body -o /var/tmp/kubectl "${KUBECTL_URL}" \

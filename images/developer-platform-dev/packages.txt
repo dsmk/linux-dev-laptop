@@ -25,6 +25,7 @@ ansible-core
 awscli2
 bash-completion
 bc
+btop
 ca-certificates
 cargo
 chezmoi
@@ -47,6 +48,7 @@ gzip
 hostname
 iproute
 iputils
+jemalloc
 jq
 just
 keyutils
@@ -64,8 +66,11 @@ npm
 nss-mdns
 openssh-clients
 openssl-libs
+openbao
 opentofu
 pam
+pandoc-cli
+pandoc-common
 passwd
 pigz
 pinentry
@@ -81,12 +86,15 @@ rust
 rust-std-static
 shadow-utils
 starship
+strace
 sudo
 tar
 time
 tree
 unzip
+usbtop
 util-linux
+uv
 vte-profile
 wget
 which
