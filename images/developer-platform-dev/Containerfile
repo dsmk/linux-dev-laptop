@@ -86,6 +86,7 @@ RUN rpm --import https://packages.microsoft.com/keys/microsoft.asc \
        'gpgkey=https://packages.microsoft.com/keys/microsoft.asc' \
        > /etc/yum.repos.d/vscode.repo \
     && dnf copr enable -y atim/starship \
+    && dnf copr enable -y jdxcode/mise \
     && mapfile -t packages < <( \
          sed -e 's/#.*//' -e 's/[[:space:]]//g' \
              /usr/share/developer-platform/packages.txt \

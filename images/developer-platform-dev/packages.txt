@@ -59,6 +59,7 @@ libicu
 libunwind
 lsof
 make
+mise
 ncurses
 ninja-build
 nodejs
